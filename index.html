@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Un detalle para ti</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(#fff7fb,#ead7f0);
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+}
+
+
+/* tarjeta */
+
+.card{
+    background:white;
+    width:80%;
+    max-width:350px;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 25px #999;
+    animation:aparecer 1.5s;
+}
+
+
+/* ramo */
+
+svg{
+    width:100%;
+    animation:mover 4s infinite ease-in-out;
+    transform-origin:bottom;
+}
+
+
+/* mensaje */
+
+.note{
+    margin-top:20px;
+    color:#8e24aa;
+    font-size:25px;
+    font-style:italic;
+    animation:latido 2s infinite;
+}
+
+
+/* pétalos */
+
+.petalo{
+    position:absolute;
+    top:-20px;
+    width:15px;
+    height:15px;
+    background:#d88cff;
+    border-radius:50%;
+    animation:caer 6s infinite;
+}
+
+
+/* animaciones */
+
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+@keyframes mover{
+
+    0%,100%{
+        transform:rotate(-2deg);
+    }
+
+    50%{
+        transform:rotate(2deg);
+    }
+
+}
+
+
+@keyframes latido{
+
+    50%{
+        transform:scale(1.1);
+    }
+
+}
+
+
+@keyframes caer{
+
+    from{
+        top:-20px;
+        transform:rotate(0);
+    }
+
+    to{
+        top:100vh;
+        transform:rotate(360deg);
+    }
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- pétalos -->
+
+<div class="petalo" style="left:10%;animation-delay:1s"></div>
+<div class="petalo" style="left:30%;animation-delay:3s"></div>
+<div class="petalo" style="left:70%;animation-delay:2s"></div>
+<div class="petalo" style="left:90%;animation-delay:4s"></div>
+
+
+
+<div class="card">
+
+
+<svg viewBox="0 0 300 400">
+
+
+<!-- tallos -->
+
+<path d="M150 330 C145 250 145 170 150 70"
+stroke="#2E8B57"
+stroke-width="4"
+fill="none"/>
+
+
+<path d="M135 330 C125 240 120 180 125 100"
+stroke="#2E8B57"
+stroke-width="3"
+fill="none"/>
+
+
+<path d="M165 330 C175 240 180 180 175 100"
+stroke="#2E8B57"
+stroke-width="3"
+fill="none"/>
+
+
+
+<!-- flores -->
+
+
+<g transform="translate(150 80)">
+
+<ellipse cy="-20" rx="18" ry="28" fill="#d88cff"/>
+
+<ellipse cx="-20" cy="0" rx="18" ry="28"
+transform="rotate(-40 -20 0)"
+fill="#d88cff"/>
+
+<ellipse cx="20" cy="0" rx="18" ry="28"
+transform="rotate(40 20 0)"
+fill="#d88cff"/>
+
+<ellipse cy="22" rx="18" ry="22"
+fill="#f5b8ff"/>
+
+<circle cy="5" r="8"
+fill="#ffd54f"/>
+
+</g>
+
+
+
+<g transform="translate(120 145) scale(.8)">
+
+<ellipse cy="-20" rx="18" ry="28" fill="#d88cff"/>
+
+<ellipse cx="-20" cy="0" rx="18" ry="28"
+transform="rotate(-40 -20 0)"
+fill="#d88cff"/>
+
+<ellipse cx="20" cy="0" rx="18" ry="28"
+transform="rotate(40 20 0)"
+fill="#d88cff"/>
+
+<ellipse cy="22" rx="18" ry="22"
+fill="#f5b8ff"/>
+
+<circle cy="5" r="8"
+fill="#ffd54f"/>
+
+</g>
+
+
+
+
+<g transform="translate(180 150) scale(.8)">
+
+<ellipse cy="-20" rx="18" ry="28" fill="#d88cff"/>
+
+<ellipse cx="-20" cy="0" rx="18" ry="28"
+transform="rotate(-40 -20 0)"
+fill="#d88cff"/>
+
+<ellipse cx="20" cy="0" rx="18" ry="28"
+transform="rotate(40 20 0)"
+fill="#d88cff"/>
+
+<ellipse cy="22" rx="18" ry="22"
+fill="#f5b8ff"/>
+
+<circle cy="5" r="8"
+fill="#ffd54f"/>
+
+</g>
+
+
+
+<!-- moño -->
+
+<circle cx="150" cy="315" r="8" fill="#880e4f"/>
+
+
+<path d="M145 315 C100 280 100 330 145 320"
+fill="#d81b60"/>
+
+
+<path d="M155 315 C200 280 200 330 155 320"
+fill="#d81b60"/>
+
+
+
+</svg>
+
+
+
+<div class="note">
+Abracito
+</div>
+
+
+</div>
+
+
+</body>
+</html>
